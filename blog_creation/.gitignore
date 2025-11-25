@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.DS_Store
+uv.lock
+kickoff_response.json
+.vscode/
+*.pyc
+.venv/
